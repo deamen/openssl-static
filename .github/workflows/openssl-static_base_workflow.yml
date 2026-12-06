@@ -30,7 +30,7 @@ jobs:
         run: 7z x ./${{ inputs.openssl_pkg_name }}.zip
 
       - name: Generate makefile
-        run: perl Configure VC-WIN64A no-shared no-comp -no-zlib -no-zlib-dynamic
+        run: perl Configure VC-WIN64A no-shared no-comp no-zlib no-zlib-dynamic
         working-directory: ./${{ inputs.openssl_pkg_name }}
 
       - name: Build openssl-static
